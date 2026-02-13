@@ -20,7 +20,7 @@ const ApartmentDetails = () => {
   };
 
   return (
-    <div className="pb-24">
+    <div className="pb-40">
       <img src={apt.image} alt={apt.title} className="w-full h-72 object-cover" />
       
       <div className="p-6 bg-white -mt-6 rounded-t-3xl relative">
@@ -38,7 +38,7 @@ const ApartmentDetails = () => {
         </p>
 
         {/* 📱 Boutons fixes en bas pour contacter */}
-        <div className="fixed bottom-0 left-0 right-0 p-4 bg-white border-t max-w-[480px] mx-auto">
+        <div className="fixed bottom-[70px] left-0 right-0 p-4 bg-white border-t max-w-[480px] mx-auto z-40">
           <div className="flex justify-between items-center gap-4">
             <div>
               <p className="text-sm text-gray-400 font-medium">Prix mensuel</p>
