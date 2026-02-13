@@ -12,7 +12,7 @@ const Home = () => {
   <div className="absolute -top-10 -right-10 w-32 h-32 bg-[#94D358] opacity-10 rounded-full blur-3xl"></div>
 
   <h1 className="text-3xl font-extrabold leading-tight mb-2">
-    Votre appartement à <span className="text-[#FFC80D]">2km</span> de votre campus
+    Votre appartement <span className="text-[#FFC80D]">près</span> de votre campus
   </h1>
   <p className="text-gray-300 text-sm mb-6 opacity-80">
     Recherchez, comparez et réservez des logements de qualité au Cameroun.
